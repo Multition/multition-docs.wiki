@@ -6,3 +6,5 @@
 - [User Stories and Flows](https://github.com/Multition/multition-docs/wiki/User-Stories-and-Flows)
 - [Project Plan](https://github.com/Multition/multition-docs/wiki/Project-Plan)
 - [GitHub Project](https://github.com/orgs/Multition/projects/3)
+- [Assignment 2](https://github.com/Multition/multition-docs/wiki/Assignment-2)
+- [Usability Testing](https://github.com/Multition/multition-docs/wiki/Usability-Testing)

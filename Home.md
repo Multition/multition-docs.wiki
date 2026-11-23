@@ -15,3 +15,7 @@ Multition giúp sinh viên tìm hoặc tuyển đồng đội cho một cuộc t
 | [Project Plan](https://github.com/Multition/multition-docs/wiki/Project-Plan) | Milestones, phân công, backlog và liên kết từ bằng chứng đến issue |
 
 [Báo cáo BTL 1 (PDF)](https://github.com/Multition/multition-docs/blob/main/reports/multition-assignment-1.pdf) · [Organization](https://github.com/Multition) · [GitHub Project](https://github.com/orgs/Multition/projects/3) · [Dữ liệu khảo sát](https://docs.google.com/spreadsheets/d/1psu8uWvu9DSsDXeeGCLJ9KWcaDzIQKc1x70J1XTbzUg/edit?gid=897518178)
+
+## Assignment 2 · Product Design and Validation
+
+[Đối chiếu MVP và prototype](https://github.com/Multition/multition-docs/wiki/Assignment-2) · [Kế hoạch usability testing](https://github.com/Multition/multition-docs/wiki/Usability-Testing)
