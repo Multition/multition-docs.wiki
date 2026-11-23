@@ -22,7 +22,7 @@ Kế hoạch là phỏng vấn 8–10 sinh viên từng tìm hoặc tuyển đ�
 
 ## User and Market Research
 
-Khảo sát trực tuyến ghi nhận phản hồi từ **08/10 đến 13/10/2026**. Tổng có **23 phản hồi**. 17 phản hồi chuyên sâu gồm 4 đã từng thi, 2 đang tìm cuộc thi hoặc đội và 11 dự định tham gia. 6 phản hồi còn lại chọn không có nhu cầu. Phân tích câu nhiều lựa chọn theo lượt chọn. Bảng phản hồi không ghi kênh phát form, tiêu chí tuyển mẫu và số người được mời, nên chưa tính được tỷ lệ phản hồi.
+Khảo sát trực tuyến ghi nhận phản hồi từ **08/10 đến 13/10/2026**. Tổng có **23 phản hồi**. 17 phản hồi chuyên sâu gồm 4 đã từng thi, 2 đang tìm cuộc thi hoặc đội và 11 dự định tham gia. 6 phản hồi còn lại chọn không có nhu cầu. Phân tích câu nhiều lựa chọn theo lượt chọn. Nhóm chỉ mời người trong lớp tham gia khảo sát. Số người được mời chưa được ghi lại, nên chưa tính được tỷ lệ phản hồi.
 
 | Phát hiện | Hàm ý cho MVP |
 | --- | --- |
@@ -32,7 +32,7 @@ Khảo sát trực tuyến ghi nhận phản hồi từ **08/10 đến 13/10/202
 | **S4.** 12/17 chọn trò chuyện/phỏng vấn để đánh giá ứng viên. Mục chat trực tiếp/đánh giá uy tín gộp hai tính năng và có 3/17 lượt chọn. | Thử chat văn bản tối giản và đo xem cuộc trao đổi làm rõ điều gì trước khi chốt đội. |
 | **S5.** 13/17 tìm qua người quen. Phản hồi mở nêu lo ngại ít người dùng và lộ thông tin cá nhân. | Thí điểm trong một cộng đồng cuộc thi có người tìm lẫn người tuyển. |
 
-Hai phản hồi trùng phần câu trả lời và một phản hồi chưa nhất quán về kinh nghiệm được giữ trong thống kê. Câu hỏi có cả cuộc thi và dự án học thuật, mẫu chủ yếu có người dự định tham gia. Kết quả định hướng thiết kế và chưa đo hành vi liên hệ trên Multition.
+Hai phản hồi trùng phần câu trả lời và một phản hồi chưa nhất quán về kinh nghiệm được giữ trong thống kê. Câu hỏi có cả cuộc thi và dự án học thuật, mẫu mời trong phạm vi lớp có nhiều người mới dự định tham gia. Kết quả định hướng thiết kế và chưa đo hành vi liên hệ trên Multition.
 
 <details>
 <summary>Câu hỏi khảo sát trong bảng phản hồi</summary>
