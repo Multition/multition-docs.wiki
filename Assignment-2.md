@@ -48,4 +48,4 @@ Nhóm chọn tham chiếu Figma, nhận diện, nội dung sản phẩm và ph�
 
 ## Usability testing
 
-Nhóm sẽ thực hiện thử nghiệm tác vụ với ít nhất ba người ngoài nhóm và bổ sung quan sát, kết luận cùng minh chứng trước/sau. [Kế hoạch test và mẫu ghi nhận](https://github.com/Multition/multition-docs/wiki/Usability-Testing) · [Issue theo dõi](https://github.com/Multition/multition-docs/issues/4)
+Nhóm đã chỉnh luồng lọc cuộc thi ngay trên Home và mở rộng danh sách mẫu trong Search. Wiki ghi lại ảnh trước/sau, kết quả kiểm tra trên Figma Present và các tác vụ để thử lại. Kế hoạch đánh giá với ít nhất ba người ngoài nhóm có kèm mẫu ghi quan sát và phản hồi. [Hai thay đổi và kế hoạch test](https://github.com/Multition/multition-docs/wiki/Usability-Testing) · [Issue theo dõi](https://github.com/Multition/multition-docs/issues/4)
