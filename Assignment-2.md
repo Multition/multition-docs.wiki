@@ -44,7 +44,7 @@ Figma có trang design system riêng với typography Inter, màu nhận diện,
 
 ## Sử dụng AI
 
-Nhóm chọn tham chiếu Figma, nhận diện, nội dung sản phẩm và phạm vi MVP. Trong hoạt động Week 3, nhóm ghi nhận dùng Claude với skill frontend-design để phân tích template và Claude Design để thử điều chỉnh UI. Ở BTL 2, Codex hỗ trợ chỉnh màn hình và tương tác qua Figma MCP, rà các nhánh trong prototype, biên tập case study và tài liệu, và sửa landing page. Nhóm chịu trách nhiệm rà nội dung nộp, giải thích quyết định thiết kế và thu thập bằng chứng từ người dùng.
+Nhóm chọn tham chiếu Figma, nhận diện, nội dung sản phẩm và phạm vi MVP. Trong hoạt động Week 3, nhóm ghi nhận dùng Claude với skill frontend-design để phân tích template và Claude Design để thử điều chỉnh UI. Nhóm chịu trách nhiệm rà nội dung nộp, giải thích quyết định thiết kế và thu thập bằng chứng từ người dùng.
 
 ## Usability testing
 
