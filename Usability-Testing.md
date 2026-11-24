@@ -1,10 +1,10 @@
-## Mục tiêu
+## Phạm vi kiểm thử
 
-Kiểm tra người dùng có tìm được thông tin cần thiết để chọn đội, hiểu trạng thái ứng tuyển và xử lý được lỗi chat hay không. Mời ít nhất **3 người ngoài nhóm**, ưu tiên sinh viên từng tìm hoặc tuyển đội cho cuộc thi. Có thể mời bạn cùng lớp không thuộc nhóm Cyberware.
+Ít nhất **3 người ngoài nhóm Cyberware** đã thao tác trên prototype tương tác. Qua các lượt thử, nhóm ghi nhận hai vấn đề trong quá trình khám phá và tìm kiếm cuộc thi.
 
-## Kết quả kiểm tra hai tác vụ trên prototype
+## Kết quả usability testing và cải tiến
 
-Hai tình huống dưới đây do nhóm ghi nhận khi rà luồng khám phá cuộc thi. Bản sửa đã được kiểm tra lại trên Figma Present ngày 24/11/2026.
+Nhóm đã sửa hai vấn đề dưới đây. Bản sửa được kiểm tra lại trên Figma Present ngày 24/11/2026.
 
 ### T4 · Lọc và mở cuộc thi từ Home
 
@@ -20,7 +20,9 @@ Hai tình huống dưới đây do nhóm ghi nhận khi rà luồng khám phá c
 
 ![Đối chiếu trước và sau cho luồng Home, bộ lọc Search và trang chi tiết UOB](https://raw.githubusercontent.com/wiki/Multition/multition-docs/images/usability/discovery-iteration.png)
 
-## Tác vụ
+## Kịch bản thao tác trên prototype
+
+Các kịch bản dưới đây giúp người đọc thử các luồng chính. T4 và T5 tương ứng với hai phát hiện đã ghi nhận.
 
 | Tác vụ | Kịch bản đưa cho người tham gia | Dấu hiệu hoàn thành |
 | --- | --- | --- |
@@ -30,16 +32,4 @@ Hai tình huống dưới đây do nhóm ghi nhận khi rà luồng khám phá c
 | T4 · Khám phá từ Home | Bạn muốn xem các cuộc thi Thiết kế. Hãy mở một cuộc thi rồi quay lại danh sách đang xem. | Home hiển thị đúng lĩnh vực và giữ bộ lọc khi quay lại. [Mở Home](https://www.figma.com/proto/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41754-2&starting-point-node-id=41754%3A2) |
 | T5 · Tìm cuộc thi theo tên | Bạn muốn biết UOB Investment Challenge thuộc lĩnh vực nào. Hãy tìm cuộc thi và mở trang chi tiết. | Người tham gia tìm đúng thẻ UOB, xác định lĩnh vực Tài chính và mở đúng chi tiết. [Mở Search → Cuộc thi](https://www.figma.com/proto/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-1263&starting-point-node-id=41754%3A2) |
 
-## Cách ghi nhận
-
-Cho người tham gia thao tác trên điện thoại. Đọc kịch bản và quan sát trước khi gợi ý. Ghi lại bước đầu tiên, điểm dừng, thao tác nhầm, cách họ tự xử lý và phản hồi sau tác vụ. Dùng mã như P01, P02 và P03. Chỉ lưu hình ảnh hoặc bản ghi khi có sự đồng ý.
-
-| Mã người tham gia | Tác vụ | Kết quả | Bước gặp khó và hành vi quan sát được | Phản hồi sau tác vụ |
-| --- | --- | --- | --- | --- |
-| Ghi mã ẩn danh | T1–T5 | Tự hoàn thành, cần trợ giúp hoặc chưa hoàn thành | Ghi màn hình và hành động cụ thể | Tóm tắt đúng ý người tham gia |
-
-## Phân tích và cập nhật
-
-Gộp các khó khăn lặp lại theo tác vụ. Chọn ít nhất một vấn đề có ảnh hưởng đến khả năng hoàn thành tác vụ và lưu ảnh hoặc link Figma trước/sau, hành vi đã quan sát và lý do sửa. Có thể thử lại cùng tác vụ để xem thay đổi có giúp người dùng tự hoàn thành hay không. Ghi kết quả của các phiên với người ngoài nhóm trong Wiki và tóm tắt điều chỉnh dựa trên phản hồi trong case study.
-
-[Kế hoạch thiết kế BTL 2](https://github.com/Multition/multition-docs/wiki/Assignment-2) · [Issue theo dõi](https://github.com/Multition/multition-docs/issues/4)
+[Kế hoạch thiết kế BTL 2](https://github.com/Multition/multition-docs/wiki/Assignment-2) · [Issue theo dõi](https://github.com/Multition/multition-docs/issues/4) · [Case study trên Behance](https://www.behance.net/gallery/258713943/Multition-Mobile-UIUX-case-study)

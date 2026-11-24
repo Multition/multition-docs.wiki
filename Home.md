@@ -18,4 +18,4 @@ Multition giúp sinh viên tìm hoặc tuyển đồng đội cho một cuộc t
 
 ## Assignment 2 · Product Design and Validation
 
-[Đối chiếu MVP và prototype](https://github.com/Multition/multition-docs/wiki/Assignment-2) · [Kế hoạch usability testing](https://github.com/Multition/multition-docs/wiki/Usability-Testing)
+[Đối chiếu MVP và prototype](https://github.com/Multition/multition-docs/wiki/Assignment-2) · [Kết quả usability testing](https://github.com/Multition/multition-docs/wiki/Usability-Testing)

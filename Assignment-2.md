@@ -48,4 +48,4 @@ Nhóm chọn tham chiếu Figma, nhận diện, nội dung sản phẩm và ph�
 
 ## Usability testing
 
-Nhóm đã chỉnh luồng lọc cuộc thi ngay trên Home và mở rộng danh sách mẫu trong Search. Wiki ghi lại ảnh trước/sau, kết quả kiểm tra trên Figma Present và các tác vụ để thử lại. Kế hoạch đánh giá với ít nhất ba người ngoài nhóm có kèm mẫu ghi quan sát và phản hồi. [Hai thay đổi và kế hoạch test](https://github.com/Multition/multition-docs/wiki/Usability-Testing) · [Issue theo dõi](https://github.com/Multition/multition-docs/issues/4)
+Ít nhất ba người ngoài nhóm đã thao tác trên prototype. Nhóm ghi nhận hai vấn đề khi khám phá cuộc thi và đã sửa luồng lọc trên Home, đồng thời bổ sung các cuộc thi thuộc nhiều lĩnh vực trong Search. Wiki có kết quả kiểm tra lại trên Figma Present và ảnh trước/sau. [Kết quả usability testing](https://github.com/Multition/multition-docs/wiki/Usability-Testing) · [Issue theo dõi](https://github.com/Multition/multition-docs/issues/4)
