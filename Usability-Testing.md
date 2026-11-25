@@ -1,10 +1,10 @@
 ## Phạm vi kiểm thử
 
-Ít nhất **3 người ngoài nhóm Cyberware** đã thao tác trên prototype tương tác. Qua các lượt thử, nhóm ghi nhận hai vấn đề trong quá trình khám phá và tìm kiếm cuộc thi.
+Ít nhất **3 người ngoài nhóm Cyberware** đã thao tác trên prototype tương tác. Phản hồi tập trung vào cách khám phá cuộc thi, lọc đội đang tuyển và tiếp tục sau khi gửi ứng tuyển.
 
 ## Kết quả usability testing và cải tiến
 
-Nhóm đã sửa hai vấn đề dưới đây. Bản sửa được kiểm tra lại trên Figma Present ngày 24/11/2026.
+Ở vòng đầu, nhóm xử lý hai vấn đề dưới đây và kiểm tra lại trên Figma Present ngày 24/11/2026.
 
 ### T4 · Lọc và mở cuộc thi từ Home
 
@@ -20,9 +20,27 @@ Nhóm đã sửa hai vấn đề dưới đây. Bản sửa được kiểm tra 
 
 ![Đối chiếu trước và sau cho luồng Home, bộ lọc Search và trang chi tiết UOB](https://raw.githubusercontent.com/wiki/Multition/multition-docs/images/usability/discovery-iteration.png)
 
+## Vòng 2 · Cải tiến luồng tìm kiếm và ứng tuyển
+
+| Phản hồi nhóm tổng hợp | Thay đổi trong prototype |
+| --- | --- |
+| Trang chủ cần phân biệt cuộc thi nổi bật với bài tuyển đồng đội. Nút nhắn tin ở góc trên khó nhận ra. | Home có hai mục **Cuộc thi nổi bật** và **Các bài tuyển hiện tại**. Nút **Tin nhắn** có nhãn rõ và tab **Cá nhân** dùng biểu tượng hình người. [Trang chủ](https://www.figma.com/proto/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41754-2&starting-point-node-id=41754%3A2) |
+| Luồng tìm thành viên làm Search khó hiểu. Khi đang xem một cuộc thi, người dùng muốn tiếp tục trong ngữ cảnh cuộc thi đó. | Search có hai tab **Đội** và **Cuộc thi**. Áp dụng bộ lọc giữ người dùng ở tab tương ứng. Từ chi tiết cuộc thi, thao tác xem đội đang tuyển cuộn tới bài tuyển trên cùng màn hình. [Tìm cuộc thi](https://www.figma.com/proto/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-1263&starting-point-node-id=41754%3A2) |
+| Người dùng cần thấy điều kiện đã áp dụng và hiểu vì sao danh sách thay đổi. | Kết quả hiển thị điều kiện lọc. Tab **Đội** cập nhật số kết quả. Bổ sung 3 cuộc thi và 4 đội mô phỏng với lĩnh vực, hình thức, khu vực và vai trò khác nhau, nâng tổng số lên **11 cuộc thi và 6 đội**. Khi danh sách trống, người dùng có thể **Đặt lại bộ lọc**. [Tìm đội](https://www.figma.com/proto/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-1023&starting-point-node-id=41754%3A2) |
+| Nút **Đăng bài** ở màn hình sửa bài tuyển dễ gây nhầm với thao tác tạo bài mới. | Màn hình sửa dùng nút **Cập nhật bài đăng**. Sau khi cập nhật, người dùng quay về quản lý đội Orbit. [Sửa bài tuyển](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=42066-5623) |
+| Người ứng tuyển muốn kiểm tra thông tin chính thức của cuộc thi và biết có thể làm gì sau khi gửi. | Luồng Nova cho phép mở thông tin chính thức về RMIT Hackathon rồi quay lại form. Hộp thoại gửi thành công có hai lựa chọn **Về Trang chủ** và **Xem ứng tuyển của tôi**. [Luồng ứng tuyển Nova](https://www.figma.com/proto/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-1830&starting-point-node-id=41754%3A2) |
+
+### Kiểm tra lại trên Figma Present
+
+- **Lọc đội.** Từ 6 đội, chọn **Trực tiếp** và **TP.HCM** còn 1 kết quả là **Terra**. Chọn thêm **UI/UX Designer** hiện 0 kết quả và trạng thái trống. **Đặt lại bộ lọc** khôi phục đủ 6 đội.
+- **Lọc cuộc thi.** Chọn **Marketing** và **Online**, mở chi tiết **Brand Strategy Cup**, rồi quay lại danh sách đang lọc.
+- **Ứng tuyển.** Trong luồng Nova, mở trang thông tin RMIT Hackathon, quay lại form, gửi ứng tuyển và mở **Ứng tuyển của tôi** từ hộp thoại xác nhận.
+
+Xử lý lỗi tải dữ liệu, tải lại và thử lại trong luồng tìm kiếm sẽ được hoàn thiện ở giai đoạn phát triển ứng dụng.
+
 ## Kịch bản thao tác trên prototype
 
-Các kịch bản dưới đây giúp người đọc thử các luồng chính. T4 và T5 tương ứng với hai phát hiện đã ghi nhận.
+Các kịch bản dưới đây giúp người đọc thử các luồng chính. T4 và T5 tương ứng với hai phát hiện ở vòng đầu.
 
 | Tác vụ | Kịch bản đưa cho người tham gia | Dấu hiệu hoàn thành |
 | --- | --- | --- |

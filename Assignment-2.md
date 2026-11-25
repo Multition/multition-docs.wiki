@@ -44,8 +44,8 @@ Figma có trang design system riêng với typography Inter, màu nhận diện,
 
 ## Sử dụng AI
 
-Nhóm chọn tham chiếu Figma, nhận diện, nội dung sản phẩm và phạm vi MVP. Trong hoạt động Week 3, nhóm ghi nhận dùng Claude với skill frontend-design để phân tích template và Claude Design để thử điều chỉnh UI. Nhóm chịu trách nhiệm rà nội dung nộp, giải thích quyết định thiết kế và thu thập bằng chứng từ người dùng.
+Nhóm chọn tham chiếu Figma, nhận diện, nội dung sản phẩm và phạm vi MVP. Trong hoạt động Week 3, nhóm ghi nhận dùng Claude với skill frontend-design để phân tích template và Claude Design để thử điều chỉnh UI. Ở vòng 2, Codex hỗ trợ chỉnh prototype theo phản hồi nhóm tổng hợp, tạo dữ liệu và ảnh minh họa cho các cuộc thi mô phỏng, và kiểm tra các luồng đã sửa trong Figma Present. Nhóm chịu trách nhiệm rà nội dung nộp, giải thích quyết định thiết kế và thu thập bằng chứng từ người dùng.
 
 ## Usability testing
 
-Ít nhất ba người ngoài nhóm đã thao tác trên prototype. Nhóm ghi nhận hai vấn đề khi khám phá cuộc thi và đã sửa luồng lọc trên Home, đồng thời bổ sung các cuộc thi thuộc nhiều lĩnh vực trong Search. Wiki có kết quả kiểm tra lại trên Figma Present và ảnh trước/sau. [Kết quả usability testing](https://github.com/Multition/multition-docs/wiki/Usability-Testing) · [Issue theo dõi](https://github.com/Multition/multition-docs/issues/4)
+Ít nhất ba người ngoài nhóm đã thao tác trên prototype. Từ phản hồi, nhóm giữ việc duyệt và lọc cuộc thi trong đúng ngữ cảnh, làm rõ kết quả lọc ở hai tab **Đội** và **Cuộc thi**, cập nhật màn hình sửa bài tuyển và bổ sung lựa chọn sau khi gửi ứng tuyển. Wiki ghi lại từng thay đổi, ảnh trước/sau của vòng đầu và các luồng đã kiểm tra lại trong Figma Present. [Kết quả usability testing](https://github.com/Multition/multition-docs/wiki/Usability-Testing) · [Issue theo dõi](https://github.com/Multition/multition-docs/issues/4)
