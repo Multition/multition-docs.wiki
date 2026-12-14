@@ -19,3 +19,7 @@ Multition giúp sinh viên tìm hoặc tuyển đồng đội cho một cuộc t
 ## Assignment 2 · Product Design and Validation
 
 [Đối chiếu MVP và prototype](https://github.com/Multition/multition-docs/wiki/Assignment-2) · [Kết quả usability testing](https://github.com/Multition/multition-docs/wiki/Usability-Testing)
+
+## Assignment 3 · Hiện thực và phát hành
+
+Nhóm triển khai theo [đặc tả MVP hiện hành](https://github.com/Multition/multition-docs/blob/main/architecture/assignment-3.md) và [bộ bàn giao kỹ thuật](https://github.com/Multition/multition-docs/blob/main/development/assignment-3-handoff.md). Công việc và tiến độ nằm trên [GitHub Project](https://github.com/orgs/Multition/projects/3).

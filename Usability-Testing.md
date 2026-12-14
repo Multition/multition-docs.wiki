@@ -1,5 +1,7 @@
 ## Phạm vi kiểm thử
 
+Các kết quả dưới đây ghi nhận những phiên bản được kiểm thử trong BTL 2. Prototype hiện tại dùng Home cho cuộc thi nổi bật và Search theo từ khóa. Xem [luồng triển khai BTL 3](https://github.com/Multition/multition-docs/blob/main/architecture/assignment-3.md).
+
 Ít nhất **3 người ngoài nhóm Cyberware** đã thao tác trên prototype tương tác. Phản hồi tập trung vào cách khám phá cuộc thi, lọc đội đang tuyển và tiếp tục sau khi gửi ứng tuyển.
 
 ## Kết quả usability testing và cải tiến

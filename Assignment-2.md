@@ -4,6 +4,8 @@ Multition giúp sinh viên tìm đồng đội cho cuộc thi bằng bài tuyể
 
 [Figma đã nộp](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41751-4) · [Behance](https://www.behance.net/gallery/258713943/Multition-Mobile-UIUX-case-study) · [Landing page](https://multition-web.vercel.app/) · [GitHub Project](https://github.com/orgs/Multition/projects/3)
 
+Trang này lưu quyết định thiết kế của BTL 2. Prototype công khai tiếp tục được cập nhật theo [phạm vi BTL 3](https://github.com/Multition/multition-docs/blob/main/architecture/assignment-3.md).
+
 ## Đối chiếu với BTL 1
 
 | Quyết định BTL 1 | Thiết kế BTL 2 | Lý do |
@@ -17,17 +19,17 @@ Multition giúp sinh viên tìm đồng đội cho cuộc thi bằng bài tuyể
 
 ## Điểm bắt đầu và phạm vi prototype
 
-- [Đăng ký và tạo hồ sơ](https://www.figma.com/proto/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-417&starting-point-node-id=41755%3A417)
+- [Đăng nhập Google và tạo hồ sơ](https://www.figma.com/proto/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-487&starting-point-node-id=41755%3A487)
 - [Tìm và ứng tuyển vào Nova](https://www.figma.com/proto/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41754-2&starting-point-node-id=41754%3A2)
 - [Duyệt ứng viên và xác nhận thành viên Orbit](https://www.figma.com/proto/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-3172&starting-point-node-id=41755%3A3172)
 - [Yêu cầu trò chuyện và chat nhóm](https://www.figma.com/proto/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41756-2426&starting-point-node-id=41756%3A2426)
 
 | Story BTL 1 | Màn hình và trạng thái trong Figma |
 | --- | --- |
-| US01, US05 · Khám phá và lọc | [Tìm cuộc thi](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-1263), [bộ lọc](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-1403) và [không có kết quả](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-1596). |
+| US01, US05 · Khám phá cuộc thi | [Trang chủ](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41754-2), [tìm cuộc thi](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-1263) và [tìm đội đang tuyển](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-1023). |
 | US02, US03 · Hồ sơ và quyền chia sẻ | [Chỉnh hồ sơ](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-2255), [thêm bằng chứng](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41758-3219) và [quyền riêng tư](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-2487). |
 | US04, US08 · Đăng và đóng tuyển | [Đăng bài](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-2601), [quản lý đội](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-3172) và [đã đóng tuyển](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41762-3846). |
-| US06, US07 · Ứng tuyển và lời mời | [Hồ sơ đang chờ](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41756-2030), [duyệt ứng viên](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-3421), [phản hồi lời mời](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41756-2219) và [xác nhận thành viên](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41756-2330). |
+| US06, US07 · Ứng tuyển và xác nhận thành viên | [Hồ sơ đang chờ](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41756-2030), [duyệt ứng viên](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41755-3421) và [xác nhận thành viên](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41756-2330). |
 | US09–US11 · Chat 1–1 | [Yêu cầu trò chuyện](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41756-2636) và [hội thoại văn bản](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41756-2754). |
 | US12, US13 · Chat nhóm và thông báo | [Gửi lỗi và thử lại](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41920-4896), [tin đã gửi](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41758-3621), [thông báo cũ](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41921-4937) và [từ chối quyền truy cập](https://www.figma.com/design/ENZdffcHP6mCAMzyCR0hgQ/Multition-Figma-Prototype?node-id=41921-4979). |
 

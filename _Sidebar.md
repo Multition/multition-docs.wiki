@@ -8,3 +8,4 @@
 - [GitHub Project](https://github.com/orgs/Multition/projects/3)
 - [Assignment 2](https://github.com/Multition/multition-docs/wiki/Assignment-2)
 - [Usability Testing](https://github.com/Multition/multition-docs/wiki/Usability-Testing)
+- [Assignment 3 · Bàn giao phát triển](https://github.com/Multition/multition-docs/blob/main/development/assignment-3-handoff.md)
